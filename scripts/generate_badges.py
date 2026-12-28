@@ -65,7 +65,7 @@ STATIC_BADGES = [
     ("tech-claude-codex.svg", "", "Claude Code & Codex", "#555555", "#7C3AED", "#ffffff"),
     ("tech-antigravity.svg", "", "Google Antigravity", "#555555", "#2563EB", "#ffffff"),
     ("tech-mcp.svg", "MCP", "Protocol", "#555555", "#06B6D4", "#ffffff"),
-    ("tech-openai-api.svg", "", "OpenAI Compatible API", "#555555", "#0F172A", "#ffffff"),
+    ("tech-openai-api.svg", "", "OpenAI API", "#555555", "#0F172A", "#ffffff"),
     ("tech-git.svg", "", "Git", "#555555", "#F05032", "#ffffff"),
     ("tech-github.svg", "", "GitHub", "#555555", "#181717", "#ffffff"),
 ]
@@ -142,7 +142,7 @@ def estimate_text_width(text: str) -> float:
         code = ord(ch)
         if code > 0x2E80:  # CJK / full-width
             width += 11.4
-        elif ch in "ilI1.,;:|!'`":
+        elif ch in "ilI.,;:|!'`":
             width += 3.8
         elif ch in "fjrt()[]{} ":
             width += 4.5

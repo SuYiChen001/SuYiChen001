@@ -26,7 +26,7 @@
 
 > *"AI will be the lens through which you see the world, not just a tool for getting things done. The fight for the ability to shape that lens yourself is nothing less than the fight for the humanity in you."*
 >
-> 「AI 终将成为你观察世界的透镜，而不只是办事的工具；争取亲手塑造这枚透镜的能力，本质上就是捍卫你内心的人性。」
+> 「AI 终将成为你观察世界的透镜，而不只是办事的工具；争取亲手塑造这枚透镜的能力，本质上就是捍卫你内心的人性。」<br />
 > — **[p-e-w/heretic](https://github.com/p-e-w/heretic)**
 
 ## Focus & Engineering

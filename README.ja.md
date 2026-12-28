@@ -24,7 +24,7 @@
   <a href="https://github.com/SuYiChen001?tab=repositories&amp;q=&amp;type=source&amp;language=&amp;sort=stargazers">全リポジトリ（Star 順）</a>
 </p>
 
-> *"AI will be the lens through which you see the world, not just a tool for getting things done. The fight for the ability to shape that lens yourself is nothing less than the fight for the humanity in you."*
+> *"AI will be the lens through which you see the world, not just a tool for getting things done. The fight for the ability to shape that lens yourself is nothing less than the fight for the humanity in you."*<br />
 > — **[p-e-w/heretic](https://github.com/p-e-w/heretic)**
 
 ## Focus & Engineering
